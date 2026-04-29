@@ -1,0 +1,9 @@
+Dynamic Pricing AI Project
+
+Files:
+- app.py
+- pricing_model.pkl
+- feature_columns.pkl
+- dynamic_pricing.csv
+- requirements.txt
+- README.md
